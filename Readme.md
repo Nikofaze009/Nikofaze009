@@ -1,92 +1,21 @@
-<p align="center">
-  <img src="yo.webp" alt="Vinland Saga Banner" width="800"/>
-</p>
+# Pratham Singh
 
-<!-- Profile README for Pratham -->
+I’m a BCA student at KLE Technological University, Hubli. I work on language model training, applied NLP, and computer vision.
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub+%E2%80%94+I'm+Pratham" alt="Typing SVG" />
-</div>
+## Selected projects
 
-<h3 align="center">Developer | Tech Explorer |</h3>
+- **PLLMv2** — Pretrained a 110M-parameter decoder-only Transformer in PyTorch on roughly one billion tokens and evaluated LoRA adapters on structured output tasks.
+- **ResolverAI** — Compared claims from documents and URLs using sentence embeddings and DeBERTa-v3, with a FastAPI inference service and a Next.js interface.
+- **Friday Desktop Assistant** — Built a Windows voice assistant with Faster Whisper, Ollama, streaming speech synthesis, and a desktop overlay.
+- **Smart Vision AI** — Built video preprocessing and training workflows and helped integrate models for GPU-accelerated video analytics.
+- **CropGuard AI** — Fine-tuned MobileNetV2 for 15 leaf-health classes. It reached 98.1% accuracy on the PlantVillage test split.
 
+## Research
 
-## 🌟 About Me
-- 💻 Passionate about **Software Development & Full-Stack Projects**  
-- 🚀 Exploring **AI, Data Structures, Web Development, Cloud Tech**  
-- 🧠 Strong foundation in **C, C++, Python, Java, DS & Algorithms**  
-- ⚔️ Inspired by **Vinland Saga’s philosophy of growth & resilience**  
-- 🎯 Goal: Build scalable applications & contribute to impactful open-source  
+I co-authored three conference papers on detecting DDoS traffic in software-defined networks.
 
+- [Multi-feature selection with XGBoost and recurrent neural networks](https://doi.org/10.1007/978-3-032-31119-1_48) · Springer Nature
+- [Multi-feature selection and language models](https://doi.org/10.1007/978-3-032-04312-2_7) · Springer Nature
+- [Transformer-based detection with optimized feature selection](https://doi.org/10.1109/INSPIRE67328.2025.11300566) · IEEE
 
-## 🛠️ Tech Stack & Skills
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,cpp,c,java,php,mysql,git,github,vscode,figma&perline=7" />
-</p>
-
-<p align="center">
-  <b>Currently Exploring:</b> Google AI | Advanced Data Structures | Cloud Tech
-</p>
-
-
-
-## 🎥 Vinland Saga Vibes  
-<p align="center">
-  <img src="thorkel.gif" alt="Vinland Saga Banner" width="250"/>
-  <img src="thors.gif" width="250"/>
-  <img src="changes.gif" width="250"/>
-</p>
-
-<p align="center">
-  <em>"You have no enemies. No one in this world deserves your hatred." – Thors</em>
-</p>
-
-
-
-## 📊 GitHub Analytics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pratham&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pratham&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratham&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
-
-
-## 🚀 Projects & Highlights
-- 🔹 **⦰ BEYOND BOUNDARIES** – Women’s Safety Website with custom dashboard & QR login  
-- 🔹 **AI-Powered Emotion-Aware Chatbot** – Real-time tone adjustment  
-- 🔹 **Plant Disease Detection (Tomato Focused)** using AI/ML  
-- 🔹 Exploring **Google AI & Cloud Integrations**  
-
-
-
-## 🌐 Connect With Me
-<p align="center">
-  <a href="https://github.com/Pratham"><img src="https://skillicons.dev/icons?i=github" width="50"/></a>
-  <a href="https://linkedin.com"><img src="https://skillicons.dev/icons?i=linkedin" width="50"/></a>
-  <a href="https://twitter.com"><img src="https://skillicons.dev/icons?i=twitter" width="50"/></a>
-  <a href="mailto:youremail@example.com"><img src="https://skillicons.dev/icons?i=gmail" width="50"/></a>
-</p>
-
-
-
-## 🐍 Contribution Graph & Snake Animation
-<p align="center">
-  <img src="github-contribution-grid-snake.gif" alt="snake animation" />
-</p>
-
-
-
-
-
-## 🗡️ Final Words
-<p align="center">
-  <b>"A true warrior doesn’t need a sword." – Thors</b>  
-</p>
-
-<p align="center">
-  ⚡ Inspired by Vinland Saga | Powered by Code ⚡
-</p>
+[LinkedIn](https://www.linkedin.com/in/pratham-singh07/)
